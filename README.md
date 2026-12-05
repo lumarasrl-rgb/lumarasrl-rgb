@@ -16,8 +16,13 @@
 ### Stack
 `Astro` · `TypeScript` · `Three.js` · `GSAP` · `Tailwind` · `Vercel` · `Claude`
 
-### Currently exploring
-Claude skills & agents for faster, better client work.
+### Free Claude skills
+| Skill | What it does |
+|---|---|
+| **[lumara-web-stack](https://github.com/lumarasrl-rgb/lumara-web-stack)** | Our system for premium client websites: creative direction, anti-AI checklist, motion & 3D, local SEO, 11 industry playbooks, QA |
+| **[local-business-website](https://github.com/lumarasrl-rgb/local-business-website-skill)** | A simple, fast method for local business sites that rank locally and bring calls |
+
+See the work: **[lumara-showcase](https://github.com/lumarasrl-rgb/lumara-showcase)**
 
 ---
 
